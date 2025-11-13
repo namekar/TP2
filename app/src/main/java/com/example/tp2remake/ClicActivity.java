@@ -11,16 +11,16 @@ public class ClicActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_clic); // Link XML layout
+        setContentView(R.layout.activity_clic); 
 
         clicText = findViewById(R.id.clicText);
 
-        // Retrieve the message from the Intent, if any
+        
         String message = getIntent().getStringExtra("user_message");
         if (message != null && !message.isEmpty()) {
             clicText.setText(message);
         } else {
-            clicText.setText("Bonjour !"); // Default message
+            clicText.setText("Bonjour !");
         }
     }
 }
